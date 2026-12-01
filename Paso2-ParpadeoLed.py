@@ -23,7 +23,7 @@ modo=0
 def al_pulsar():
   global modo
   modo += 1
-  if modo > 5:
+  if modo > 2:
     modo = 0
 
 boton.when_pressed = al_pulsar
