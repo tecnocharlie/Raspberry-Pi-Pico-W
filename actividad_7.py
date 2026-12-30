@@ -10,7 +10,7 @@ MORSE = {
     '9': '----.'
 }
 
-ALFABETO = "ABCDEFGHIJKLMNOPQRSTUVWYZ"
+ALFABETO = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 
 def cifrar_cesar(texto, desplazamiento):
     
@@ -35,12 +35,12 @@ def enviar_morse(palabra):
         else:
             resultado += "?" + " "
         
-    print(f"El código Morse de '{palabra}' es: {resultado}")
+    print(f"El código Morse de la palabra cifrada '{palabra}' es: {resultado}")
     
 
 while True:
 
-    clave = int(input("Introduce un número entre 1 y 24: "))
+    clave = int(input("Introduce un número entre 1 y 25: "))
     palabra = input("Introduce una palabra: ").upper()
 
     if palabra == "SALIR":
