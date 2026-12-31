@@ -10,7 +10,7 @@ MORSE = {
     '9': '----.'
 }
 
-ALFABETO = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+ALFABETO = "ABCDEFGHIJKLMNOPQRSTUVWXYZ" #longitud 26
 
 def cifrar_cesar(texto, desplazamiento):
     
@@ -24,6 +24,7 @@ def cifrar_cesar(texto, desplazamiento):
             cifrado += caracter
     
     return cifrado
+
 
 def enviar_morse(palabra):
     
@@ -40,12 +41,12 @@ def enviar_morse(palabra):
 
 while True:
 
-    clave = int(input("Introduce un número entre 1 y 25: "))
+    desplazamiento = int(input("Introduce un número entre 1 y 25: ")) #la longitud de ALFABETO es 26, si introducimos 26 no hay cifrado
     palabra = input("Introduce una palabra: ").upper()
 
     if palabra == "SALIR":
         print("Programa finalizado")
         break
     else:
-        palabra_cifrada = cifrar_cesar(palabra,clave)
+        palabra_cifrada = cifrar_cesar(palabra,desplazamiento)
         enviar_morse(palabra_cifrada)
